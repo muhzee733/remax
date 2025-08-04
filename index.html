@@ -515,7 +515,7 @@
                                             <select id="customLangSwitcher" class="custom-lang notranslate">
                                                 <option value="">Select Language</option>
                                                 <option value="en">English</option>
-                                                <option value="ar">العربية</option>
+                                                <!-- <option value="ar">العربية</option> -->
                                                 <option value="fr">Français</option>
                                                 <option value="it">Italiano</option>
                                                 <option value="es">Español</option>
@@ -862,82 +862,7 @@
 
             <div class="swiper mySwiper position-relative">
                 <div class="swiper-wrapper mb-5">
-
-                    <!-- Slides: Make sure you have AT LEAST 5 slides for loop and 4 per view -->
-                    <div class="swiper-slide">
-                        <div class="card shadow-sm border-0 h-100 rounded-4 p-3">
-                            <h5 class="text-primary">Amina</h5>
-                            <div class="text-warning mb-2">
-                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i>
-                            </div>
-                            <p class="text-muted">I found my dream apartment in Downtown Dubai within days!</p>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card shadow-sm border-0 h-100 rounded-4 p-3">
-                            <h5 class="text-primary">Mohammed</h5>
-                            <div class="text-warning mb-2">
-                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i>
-                            </div>
-                            <p class="text-muted">Professional agents and great property options. Highly recommend!</p>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card shadow-sm border-0 h-100 rounded-4 p-3">
-                            <h5 class="text-primary">Sarah</h5>
-                            <div class="text-warning mb-2">
-                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i>
-                            </div>
-                            <p class="text-muted">The RE/MAX team is very knowledgeable and supportive throughout the
-                                process.</p>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card shadow-sm border-0 h-100 rounded-4 p-3">
-                            <h5 class="text-primary">David</h5>
-                            <div class="text-warning mb-2">
-                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i>
-                            </div>
-                            <p class="text-muted">Smooth experience from inquiry to moving in. Excellent service!</p>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card shadow-sm border-0 h-100 rounded-4 p-3">
-                            <h5 class="text-primary">Abdul</h5>
-                            <div class="text-warning mb-2">
-                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i>
-                            </div>
-                            <p class="text-muted">Trustworthy, responsive, and great at understanding my needs.</p>
-                        </div>
-                    </div>
-
-                    <div class="swiper-slide">
-                        <div class="card shadow-sm border-0 h-100 rounded-4 p-3">
-                            <h5 class="text-primary">Lina</h5>
-                            <div class="text-warning mb-2">
-                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
-                                    class="bi bi-star-fill"></i>
-                            </div>
-                            <p class="text-muted">Their listings are accurate and up-to-date. Loved the transparency!
-                            </p>
-                        </div>
-                    </div>
-
+                    
                 </div>
             </div>
         </div>
@@ -981,6 +906,37 @@
         });
     </script>
     <!-- google language end -->
+
+    <script>
+        async function loadReviews() {
+          try {
+            const response = await fetch('reviews.json'); // Adjust path if needed
+            const reviews = await response.json();
+      
+            const wrapper = document.querySelector('.swiper-wrapper');
+      
+            reviews.forEach(review => {
+              const slide = document.createElement('div');
+              slide.classList.add('swiper-slide');
+              slide.innerHTML = `
+                <div class="card shadow-sm border-0 h-100 rounded-4 p-3">
+                  <h5 class="text-primary">${review.name}</h5>
+                  <div class="text-warning mb-2">
+                    ${'<i class="bi bi-star-fill"></i>'.repeat(review.rating)}
+                  </div>
+                  <p class="text-muted">${review.text}</p>
+                </div>
+              `;
+              wrapper.appendChild(slide);
+            });
+          } catch (error) {
+            console.error('Error loading reviews:', error);
+          }
+        }
+      
+        document.addEventListener('DOMContentLoaded', loadReviews);
+      </script>
+      
 
     <!-- footer -->
     <footer class="footer-padd paddingeneral">
