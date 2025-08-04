@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RE/MAX UAE | Property</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="RE/MAX UAE- Top Real Estate Company " />
+    <meta property="og:url" content="https://remax.ae" />
+    <meta property="og:site_name" content="https://remax.ae" />
+    <meta charset="utf-8">
+    <meta property="og:description"
+        content="RE/MAX the leading real estate company in UAEoffers properties for sale and rent. And for successful business join our real estate agents or own a franchise" />
+    <meta property="og:image" itemprop="image" content="https://remax.ae/assets/img/brandlogo/remax_logo.svg" />
+    <meta name="author" content="RE/MAX UAE">
+    <link rel="icon" type="image/x-icon" href="https://remax.ae/assets/img/brandlogo/remax_logo.svg">
+    <meta name="description"
+        content="RE/MAX the leading real estate company in UAEoffers properties for sale and rent. And for successful business join our real estate agents or own a franchise">
+    <meta name="keywords" content="RE/MAX">
+    <link rel="canonical" href="https://remax.ae">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="RE/MAX UAE- Top Real Estate Company">
+    <meta name="twitter:description"
+        content="RE/MAX the leading real estate company in UAEoffers properties for sale and rent. And for successful business join our real estate agents or own a franchise">
+    <meta name="twitter:image" content="https://remax.ae/assets/img/brandlogo/remax_logo.svg">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href=https://remax.ae/assets/css/select2.css>
+    <meta name="csrf-token" content="Vjda59ca0PitZaQ1dIuTDNKyU3h81GpD6TwOvmSo">
+
+    <link rel="stylesheet" href=https://remax.ae/assets/css/style.css>
+    <link rel="stylesheet" href=https://remax.ae/assets/base/colors.css>
+    <link rel="stylesheet" href=https://remax.ae/assets/base/typography.css>
+    <link rel="stylesheet" href=https://remax.ae/assets/base/mixins.css>
+
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.theme.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+    <!-- Bootstrap style -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+
+    <style>
+        .btn-darkblue {
+            background-color: #003366;
+            color: #fff;
+            border: none;
+        }
+
+        .btn-darkblue:hover {
+            background-color: #00264d;
+            color: #fff;
+        }
+
+        .bg-darkblue {
+            background-color: #003366;
+            /* REMAX dark blue */
+        }
+
+        .breadcrumb-item+.breadcrumb-item::before {
+            content: " / ";
+            color: #ffffff;
+        }
+
+        .breadcrumb a {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+
+        .breadcrumb-item.active {
+            color: #ffffff;
+        }
+
+        #breadcrumbNav a {
+            font-size: 16px;
+        }
+
+        /* for language */
+
+        #google_translate_element * {
+            font-family: inherit !important;
+        }
+
+        #google_translate_element {
+            display: none !important;
+        }
+
+        .goog-te-combo {
+            font-size: 16px;
+            direction: ltr !important;
+            unicode-bidi: isolate !important;
+        }
+
+        .notranslate {
+            unicode-bidi: isolate;
+            direction: ltr;
+        }
+
+        /* Optional for tighter control */
+        body .custom-lang option {
+            font-family: sans-serif;
+        }
+
+        /* Hide the Google Translate top banner */
+        .goog-te-banner-frame.skiptranslate {
+            display: none !important;
+        }
+
+        body {
+            top: 0px !important;
+        }
+
+        /* Hide the Google Translate iframe completely */
+        iframe.goog-te-banner-frame {
+            display: none !important;
+        }
+
+        .goog-logo-link,
+        .goog-te-gadget {
+            display: none !important;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Breadcrumb Section -->
+    <div class="bg-darkblue py-3">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <div id="google_translate_element" style="display: none;"></div>
+                <ol class="breadcrumb mb-0" id="breadcrumbNav">
+                    <!-- breadcrumb will be injected here -->
+                </ol>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Property Details Section -->
+    <div class="container py-5">
+        <div id="propertyDetails"></div>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const id = parseInt(params.get("id"));
+        const source = params.get("source") || "data"; // default source
+
+        const jsonFile = source === "popular-areas" ? "popular-areas.json" : "data.json";
+
+        fetch(jsonFile)
+            .then(res => res.json())
+            .then(data => {
+                const category = data.find(cat => cat.id === id);
+                const container = document.getElementById("propertyDetails");
+                const breadcrumbNav = document.getElementById("breadcrumbNav");
+
+                if (!category) {
+                    container.innerHTML = `<div class="alert alert-danger">Category not found.</div>`;
+                    return;
+                }
+
+                // Generate breadcrumb HTML
+                const breadcrumbHTML = `
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item"><a href="findProperty.html">Find Property</a></li>
+        <li class="breadcrumb-item active" aria-current="page">${category.property_category}</li>
+      `;
+                breadcrumbNav.innerHTML = breadcrumbHTML;
+
+                // Generate property cards
+                let html = `<h2 class="mb-4">${category.property_category}</h2>`;
+
+                category.property.forEach(prop => {
+                    html += `
+          <div class="card mb-4 shadow-sm">
+            <div class="row g-0">
+              <div class="col-md-4">
+                <img src="${prop.property_gallery}" class="img-fluid h-100 w-100 object-fit-cover" alt="${prop.property_name}">
+              </div>
+              <div class="col-md-8 p-4">
+                <h3>${prop.property_name}</h3>
+                <h5 class="text-muted mb-2">${prop.property_sub_heading}</h5>
+                <p>${prop.property_desc}</p>
+                <ul class="list-group list-group-flush mb-3">
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-12"><strong>Location:</strong> ${prop.Location}</div>
+                         </div>
+                    </li>
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-6"><strong>Property Type:</strong> ${prop.Property_Type}</div>
+                            <div class="col-6"><strong>Bedrooms:</strong> ${prop.bedroom.join(', ')}</div>
+                        </div>
+                    </li>
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-6"><strong>Completion Date:</strong> ${prop.Completion_Date}</div>
+                            <div class="col-6"><strong>Bathrooms:</strong> ${prop.bathroom.join(', ')}</div>
+                        </div>
+                    </li>
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-6"><strong>Payment Plan:</strong> ${prop.Payment_Plan}</div>
+                            <div class="col-6"><strong>Area:</strong> ${prop.area.min_sqft} - ${prop.area.max_sqft} sqft</div>
+                        </div>
+                    </li>
+                    <li class="list-group-item">
+                        <div class="row">
+                            <div class="col-6"><strong>Starting Price:</strong> AED ${prop.Starting_Price} M</div>
+                            <div class="col-6"><strong>Status:</strong> ${prop.status}</div> 
+                        </div>
+                    </li>
+                </ul>
+
+                <button class="btn btn-darkblue" data-bs-toggle="modal" data-bs-target="#interestModal" data-project="${prop.property_name}">REGISTER INTEREST</button>
+              </div>
+            </div>
+          </div>
+        `;
+                });
+
+                container.innerHTML = html;
+            })
+            .catch(error => {
+                document.getElementById("propertyDetails").innerHTML = `<div class="alert alert-danger">Error loading property data.</div>`;
+                console.error('Error fetching JSON:', error);
+            });
+    </script>
+
+    <!-- google language -->
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'en',
+                includedLanguages: 'en,ar,fr,it,es,de,ru,hi,tr,fa,zh-CN',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                autoDisplay: false
+            }, 'google_translate_element');
+        }
+    </script>
+
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+    <script>
+        // Apply saved language
+        const savedLang = localStorage.getItem('site_language');
+        if (savedLang) {
+            document.cookie = `googtrans=/en/${savedLang};path=/;domain=${location.hostname}`;
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const langSwitcher = document.getElementById('customLangSwitcher');
+
+            // Restore selected value
+            if (savedLang) {
+                langSwitcher.value = savedLang;
+            }
+
+            langSwitcher.addEventListener('change', function () {
+                const lang = this.value;
+                localStorage.setItem('site_language', lang);
+                document.cookie = `googtrans=/en/${lang};path=/;domain=${location.hostname}`;
+                location.reload();
+            });
+        });
+    </script>
+    <!-- google language end -->
+
+    <!-- Form for user query to buy property -->
+    <div class="modal fade" id="interestModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <form action="https://formspree.io/f/mwpbdaqp" method="POST">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Register Interest</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        <input type="hidden" name="Project" id="projectInput">
+
+                        <div class="mb-3">
+                            <label>Full Name</label>
+                            <input type="text" class="form-control" name="Full Name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Email</label>
+                            <input type="email" class="form-control" name="Email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label>Phone Number</label>
+                            <input type="tel" class="form-control" name="Phone Number" placeholder="+971XXXXXXXXX"
+                                required>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-secondary">Submit</button>
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const interestModal = document.getElementById('interestModal');
+
+        interestModal.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget; // The button that triggered the modal
+            const projectName = button.getAttribute('data-project'); // Get value from data-project
+            const input = document.getElementById('projectInput'); // Hidden input inside modal
+            input.value = projectName; // Set the value
+        });
+    </script>
+
+    <footer class="footer-padd paddingeneral">
+        <div class="logo_footer">
+            <img src=https://remax.ae/assets/img/brandlogo/remax_logo.svg />
+        </div>
+        <div class="container-fluid">
+            <div class="footer-content">
+                <div class="footer-box">
+                    <div class="property_content_footer">
+                        <img src=https://remax.ae/assets/img/brandlogo/footer-logo.png class="footer_logo_uae" />
+                    </div>
+                </div>
+
+                <div class="footer-box" id="about_remax_footer">
+                    <div class="property_content_footer">
+                        <div class="footer_heads">About RE/MAX</div>
+                        <ul class="p-0">
+                            <li class="">
+                                <a href="remax_global.html">
+                                    RE/MAX Global
+                                </a>
+                            </li>
+                            <li class="">
+                                <a href="remax_uae.html">
+                                    RE/MAX UAE </a>
+                            </li>
+                            <li class="">
+                                <a href="#">RE/MAX Dream</a>
+                            </li>
+                            <li class="">
+                                <a href="contactUs.html">
+                                    Contact Us
+                                </a>
+                            </li>
+                            <li class="">
+                                <a href=https://remax.ae/privacypolicy>
+                                    Privacy Policy
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-box">
+                    <div class="property_content_footer">
+                        <div class="footer_heads">Build Career</div>
+                        <ul class="p-0">
+                            <li class="hover_color"><a href="build_career.html">Build Career with remax</a></li>
+                        </ul>
+                    </div>
+
+                </div>
+
+                <div class="footer-box  subscribefooter">
+                    <div class="footer_heads ">Subscribe to Newsletter</div>
+                    <form action="#" method="post" class="">
+                        <div class="form-row w-100 m-0">
+                            <div class="form-group w-100">
+                                <input type="text" placeholder="Enter your email here...." id="" name="">
+                                <button class="btn-secondary-radius w-100">SUBSCRIBE NOW</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="footer-box socials_cols ">
+                    <div class="property_content_footer contact_actions ">
+                        <div class="footer_heads " id="contact-Us">Contact Us</div>
+                        <ul class="p-0">
+                            <li class="">
+                                <span>
+                                    <img src="https://remax.ae/assets/img/icons/call.svg" alt="" />
+                                </span>
+                                <a href="tel:+971 58 585 0067">+971 58 585 0067</a>
+                            </li>
+                            <li>
+                                <span>
+                                    <img src=https://remax.ae/assets/img/icons/sms_light.svg />
+                                </span>
+                                <a href="mailto:info@remax.ae">ahmad.nasr@remax.ae</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <!-- <div class="property_content_footer d-block d-sm-none">
+                        <div class="footer_heads ">Join RE/MAX</div>
+                        <ul class="p-0">
+                            <li class=" hover_color"><a href="https://remax.ae/ownremax">Invest in a RE/MAX
+                                    Franchise</a></li>
+                            <li class=""><a href="https://remax.ae/buildcareer">Become a RE/MAX Agent</a></li>
+                        </ul>
+                    </div> -->
+                    <div class="social_flex property_content_footer">
+                        <div class="footer_heads " id="socials-head">Socials</div>
+                        <ul class="social-icons ">
+                            <li class="mb-0">
+                                <a href="https://www.facebook.com/p/RE-MAX-UAE-100063581856702/" target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M15.51 5.50411H17.39V2.32411C16.4798 2.22946 15.5652 2.18273 14.65 2.18411C11.93 2.18411 10.07 3.84411 10.07 6.88411V9.50411H7V13.0641H10.07V22.1841H13.75V13.0641H16.81L17.27 9.50411H13.75V7.23411C13.75 6.18411 14.03 5.50411 15.51 5.50411Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="mb-0">
+                                <a href="https://www.instagram.com/remaxuae/" target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M16 3.42676H8C5.23858 3.42676 3 5.66534 3 8.42676V16.4268C3 19.1882 5.23858 21.4268 8 21.4268H16C18.7614 21.4268 21 19.1882 21 16.4268V8.42676C21 5.66534 18.7614 3.42676 16 3.42676ZM19.25 16.4268C19.2445 18.2194 17.7926 19.6713 16 19.6768H8C6.20735 19.6713 4.75549 18.2194 4.75 16.4268V8.42676C4.75549 6.63411 6.20735 5.18225 8 5.17676H16C17.7926 5.18225 19.2445 6.63411 19.25 8.42676V16.4268ZM16.75 8.67676C17.3023 8.67676 17.75 8.22904 17.75 7.67676C17.75 7.12448 17.3023 6.67676 16.75 6.67676C16.1977 6.67676 15.75 7.12448 15.75 7.67676C15.75 8.22904 16.1977 8.67676 16.75 8.67676ZM12 7.92676C9.51472 7.92676 7.5 9.94148 7.5 12.4268C7.5 14.9121 9.51472 16.9268 12 16.9268C14.4853 16.9268 16.5 14.9121 16.5 12.4268C16.5027 11.2325 16.0294 10.0863 15.1849 9.24184C14.3404 8.39735 13.1943 7.9241 12 7.92676ZM9.25 12.4268C9.25 13.9456 10.4812 15.1768 12 15.1768C13.5188 15.1768 14.75 13.9456 14.75 12.4268C14.75 10.908 13.5188 9.67676 12 9.67676C10.4812 9.67676 9.25 10.908 9.25 12.4268Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="mb-0">
+                                <a href="https://www.linkedin.com/company/re-max-uae/?originalSubdomain=ae"
+                                    target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M21.5994 21.7847V14.7527C21.5994 11.2967 20.8554 8.65674 16.8234 8.65674C14.8794 8.65674 13.5834 9.71274 13.0554 10.7207H13.0074V8.96874H9.19141V21.7847H13.1754V15.4247C13.1754 13.7447 13.4874 12.1367 15.5514 12.1367C17.5914 12.1367 17.6154 14.0327 17.6154 15.5207V21.7607H21.5994V21.7847Z"
+                                            fill="white" />
+                                        <path d="M2.71094 8.96924H6.69494V21.7852H2.71094V8.96924Z" fill="white" />
+                                        <path
+                                            d="M4.70244 2.58643C3.43044 2.58643 2.39844 3.61843 2.39844 4.89043C2.39844 6.16243 3.43044 7.21843 4.70244 7.21843C5.97444 7.21843 7.00644 6.16243 7.00644 4.89043C7.00644 3.61843 5.97444 2.58643 4.70244 2.58643Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="mb-0">
+                                <a href="https://www.youtube.com/c/REMAXUAE/" target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M21.5914 7.38709C21.4775 6.96449 21.2549 6.57909 20.9457 6.26926C20.6366 5.95942 20.2517 5.73595 19.8294 5.62109C18.2634 5.19109 11.9984 5.18409 11.9984 5.18409C11.9984 5.18409 5.73438 5.17709 4.16738 5.58809C3.7453 5.70824 3.3612 5.93487 3.05194 6.24622C2.74269 6.55758 2.51866 6.94321 2.40138 7.36609C1.98838 8.93209 1.98438 12.1801 1.98438 12.1801C1.98438 12.1801 1.98038 15.4441 2.39038 16.9941C2.62038 17.8511 3.29538 18.5281 4.15338 18.7591C5.73538 19.1891 11.9834 19.1961 11.9834 19.1961C11.9834 19.1961 18.2484 19.2031 19.8144 18.7931C20.2369 18.6784 20.6221 18.4555 20.932 18.1463C21.2419 17.8371 21.4658 17.4523 21.5814 17.0301C21.9954 15.4651 21.9984 12.2181 21.9984 12.2181C21.9984 12.2181 22.0184 8.95309 21.5914 7.38709ZM9.99438 15.1891L9.99938 9.18909L15.2064 12.1941L9.99438 15.1891Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border_footer"></div>
+            <div class="row all_rights">
+                <div id="allRights-Reserved" class="col-12 col-sm-6">
+                    <p class="office-text fw-700">©2025. All rights reserved.</p>
+                    <p class="office-text">Each office independently owned and operated.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- bootstrap script  -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

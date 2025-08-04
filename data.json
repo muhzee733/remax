@@ -1,0 +1,1110 @@
+[
+    {
+        "id": 1,
+        "property_category": "Emaar",
+        "category_image": "./assets/emaar.jpg",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "Emaar South",
+                "property_sub_heading": "Explore the Vibrant Lifestyle of Emaar South",
+                "property_desc": "Emaar South community in Dubai South is a lively and welcoming place to call home. Surrounded by beautiful green landscapes and featuring fantastic amenities it offers a perfect blend of comfort and luxury. Whether you’re enjoying a game on the championship golf courses or relaxing in your elegant home Emaar South makes upscale living feel natural and effortless. Discover a community where modern living and relaxation come together beautifully in the heart of Dubai’s ever-evolving landscape.",
+                "Location": "Dubai South, near Al Maktoum International Airport",
+                "location_search": "Dubai South, Al Maktoum International Airport",
+                "Property_Type": "Apartments, Townhouses, Villas",
+                "Completion_Date": "July 2029",
+                "Payment_Plan": "80/20",
+                "Starting_Price": 0.95,
+                "property_gallery": "./assets/emaar1.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Townhouse",
+                    "Villa"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 700,
+                    "max_sqft": 3200
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "Greenville at Emaar South",
+                "property_category": "Emaar",
+                "property_sub_heading": "Modern Golf Living in the Heart of Dubai South",
+                "property_desc": "Experience refined golf-side living in Greenville, a vibrant neighborhood within Emaar South. Ideally located near Al Maktoum International Airport, this family-friendly community blends luxury, nature, and connectivity with lush green landscapes and modern amenities.",
+                "Location": "Within Emaar South, Dubai South – a few minutes away from Al Maktoum International Airport and the Expo City",
+                "location_search": "Dubai South, Expo City",
+                "Property_Type": "Townhouses",
+                "Completion_Date": "March 2029",
+                "Payment_Plan": "80/20",
+                "Starting_Price": 3.2,
+                "property_gallery": "./assets/emaar2.jpg",
+                "property_type_search": [
+                    "Townhouse"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    3,
+                    4
+                ],
+                "area": {
+                    "min_sqft": 1400,
+                    "max_sqft": 1900
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "Marina Cove",
+                "property_category": "Emaar",
+                "property_sub_heading": "Explore the Vibrant Lifestyle of Emaar South",
+                "property_desc": "Marina Cove seamlessly blends vibrant city living with the tranquillity of waterfront life in one of Dubai Marina’s most desirable locations. Just a short stroll away from world-class shopping, dining, and entertainment, this exclusive development offers the best of both worlds.",
+                "Location": "Dubai Marina, one of Dubai’s most vibrant waterfront districts. Close to Jumeirah Beach Residence (JBR), Dubai Marina Mall, and Marina Walk.",
+                "location_search": "Dubai Marina, near JBR and Marina Mall",
+                "Property_Type": "Apartments",
+                "Completion_Date": "October 2029",
+                "Payment_Plan": "80/20",
+                "Starting_Price": 2.0,
+                "property_gallery": "./assets/emaar3.webp",
+                "property_type_search": [
+                    "Apartment"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "area": {
+                    "min_sqft": 800,
+                    "max_sqft": 2100
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 4,
+                "property_name": "Grand Polo Villa",
+                "property_category": "Emaar",
+                "property_sub_heading": "Luxury Living with an Equestrian Legacy",
+                "property_desc": "The Emaar Grand Polo Club & Resort is an exclusive residential development that seamlessly blends luxurious living with equestrian heritage. Spanning over 5.54 million square meters, the community features 22 villa clusters comprising more than 6,600 residences. At its heart lies a 340,000 sqm polo estate, complete with three polo fields, jumping arenas, and state-of-the-art stables. The design emphasizes open green spaces, wellness amenities, and a strong sense of community.",
+                "Location": "Dubailand area, Dubai, near the existing Dubai Polo & Equestrian Club, with easy access to Sheikh Mohammed Bin Zayed Road (E311) and Al Qudra Road.",
+                "location_search": "Dubailand, Dubai Polo & Equestrian Club",
+                "Property_Type": "Villas",
+                "Completion_Date": "Q2 2029",
+                "Payment_Plan": "10/70/20",
+                "Starting_Price": 5.67,
+                "property_gallery": "./assets/grand_villa_emaar.webp",
+                "property_type_search": [
+                    "Villa"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    3,
+                    4,
+                    5
+                ],
+                "bathroom": [
+                    3,
+                    4,
+                    5
+                ],
+                "area": {
+                    "min_sqft": 3100,
+                    "max_sqft": 4800
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 5,
+                "property_name": "Altus at Dubai Creek Harbour",
+                "property_category": "Emaar",
+                "property_sub_heading": "Creekfront Elegance with Skyline Views and Natural Serenity",
+                "property_desc": "Dubai Creek Harbour offers a unique waterfront lifestyle where modern luxury meets nature. Featuring the iconic Dubai Creek Marina and close to the Ras Al Khor Wildlife Sanctuary, the community blends serene natural beauty with urban sophistication. With skyline views, world-class hotels, fine dining, retail outlets, and easy access to Downtown Dubai and the airport, it stands out as a prime destination for refined living and investment.",
+                "Location": "Dubai Creek Harbour, Ras Al Khor area – near the iconic Dubai Creek Tower (future), Dubai Creek Marina, and close to Ras Al Khor Wildlife Sanctuary.",
+                "location_search": "Dubai Creek Harbour, Ras Al Khor",
+                "Property_Type": "Apartments",
+                "Completion_Date": "January 2029",
+                "Payment_Plan": "80/20",
+                "Starting_Price": 1.6,
+                "property_gallery": "./assets/emaar5.webp",
+                "property_type_search": [
+                    "Apartment"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 900,
+                    "max_sqft": 1600
+                },
+                "status": "Offplan"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "property_category": "Damac",
+        "category_image": "./assets/damac.webp",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "Damac Island",
+                "property_category": "Damac",
+                "property_sub_heading": "Resort‑Style Island Community with Prime Dubailand Convenience",
+                "property_desc": "Damac Island offers a luxurious resort-style island community combining prime Dubailand convenience with serene waterfront living. Featuring elegant townhouses and villas, it’s designed for those seeking exclusive island living with modern amenities.",
+                "Location": "Dubai Islands (formerly Deira Islands), off the coast of Deira",
+                "location_search": "Dubai Islands, Deira",
+                "Property_Type": "Townhouses, Villas",
+                "Completion_Date": "December 2028",
+                "Payment_Plan": "75/25",
+                "Starting_Price": 2.25,
+                "property_gallery": "./assets/damac_sland.webp",
+                "property_type_search": [
+                    "Townhouse",
+                    "Villa"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    3,
+                    4,
+                    5
+                ],
+                "bathroom": [
+                    3,
+                    4,
+                    5
+                ],
+                "area": {
+                    "min_sqft": 2100,
+                    "max_sqft": 4600
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "DAMAC Chelsea Residences",
+                "property_category": "Damac",
+                "property_sub_heading": "Premier Waterfront Living with Football Legacy",
+                "property_desc": "Experience premier waterfront living inspired by the rich football legacy of Chelsea FC at DAMAC Chelsea Residences. Located near Mina Rashid Port, these stylish apartments offer vibrant community life and stunning views.",
+                "Location": "Dubai Maritime City, near Mina Rashid Port",
+                "location_search": "Dubai Maritime City, Mina Rashid",
+                "Property_Type": "Apartments",
+                "Completion_Date": "December 2029",
+                "Payment_Plan": "20/40/40",
+                "Starting_Price": 2.16,
+                "property_gallery": "./assets/damac_chelsea.jpg",
+                "property_type_search": [
+                    "Apartment"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 700,
+                    "max_sqft": 1300
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "Damac Riverside",
+                "property_category": "Damac",
+                "property_sub_heading": "Luxurious Waterfront Living",
+                "property_desc": "Damac Riverside features luxurious 4 to 5-bedroom townhouses nestled in the tranquil Damac Lagoons corridor near Damac Hills. This community offers scenic waterfront living with spacious layouts and premium amenities.",
+                "Location": "Damac Lagoons corridor near Damac Hills and Dubai South",
+                "location_search": "Damac Lagoons, near Damac Hills",
+                "Property_Type": "Townhouse",
+                "Completion_Date": "December 2027",
+                "Payment_Plan": "75/25",
+                "Starting_Price": 1.99,
+                "property_gallery": "./assets/damac-river-side.jpg",
+                "property_type_search": [
+                    "Townhouse"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    4,
+                    5
+                ],
+                "bathroom": [
+                    4,
+                    5
+                ],
+                "area": {
+                    "min_sqft": 2500,
+                    "max_sqft": 3800
+                },
+                "status": "Offplan"
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "property_category": "Binghatti",
+        "category_image": "./assets/binghatti.jpg",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "Binghatti Moon Light",
+                "property_category": "Binghatti",
+                "property_sub_heading": "Inspired Urban Living by the Creek",
+                "property_desc": "Binghatti Moonlight is an upcoming luxury residential development by Binghatti Developers, located in the vibrant Al Jaddaf Waterfront district of Dubai. The project features a striking architectural design with a moon-inspired façade, offering a blend of modern aesthetics and functionality. Residents will enjoy panoramic views of Dubai Creek, the skyline, and iconic landmarks like the Burj Khalifa. The development aims to provide a serene yet connected lifestyle, combining urban living with natural beauty.",
+                "Location": "Al Jaddaf Waterfront, Dubai",
+                "location_search": "Al Jaddaf Waterfront, Dubai Creek",
+                "Property_Type": "Studios, Apartments",
+                "Completion_Date": "Q2 2028",
+                "Payment_Plan": "50/50",
+                "Starting_Price": 1.04,
+                "property_gallery": "./assets/BInghatti-Moonlight.jpeg",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ], 
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 350,
+                    "max_sqft": 1300
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "Binghatti Aquarise",
+                "property_category": "Binghatti",
+                "property_sub_heading": "Elegant Riviera‑Inspired Living Overlooking Dubai’s Skyline",
+                "property_desc": "Following the success of Binghatti Skyrise in 2024, Aquarise brings a fresh, fluid-inspired aesthetic reminiscent of the French Riviera. Located in Business Bay, it offers graceful architecture, premium finishes, and sweeping water and city views.",
+                "Location": "Business Bay, Dubai",
+                "location_search": "Business Bay, near Dubai Canal",
+                "Property_Type": "Studios, Apartments",
+                "Completion_Date": "Q2 2027",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 1.11,
+                "property_gallery": "./assets/binghatti_aquaries.webp",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2
+                ],
+                "bathroom": [
+                    1,
+                    2
+                ],
+                "area": {
+                    "min_sqft": 320,
+                    "max_sqft": 1200
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "One by Binghatti",
+                "property_category": "Binghatti",
+                "property_sub_heading": "Signature Waterfront Elegance in the Heart of Business Bay",
+                "property_desc": "Launched May 2024, One by Binghatti is a ₹3 billion AED mega waterfront development along the Dubai Water Canal in Business Bay. With seamless connections to Downtown Dubai, the project offers sweeping views of the Burj Khalifa and canal skyline.",
+                "Location": "Business Bay, Dubai",
+                "location_search": "Business Bay, Dubai Canal",
+                "Property_Type": "Studios, Apartments, Royal Penthouse",
+                "Completion_Date": "Q4 2026",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 1.0,
+                "property_gallery": "./assets/oneBy_binghatti.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio",
+                    "Penthouse"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "area": {
+                    "min_sqft": 350,
+                    "max_sqft": 1800
+                },
+                "status": "Offplan"
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "property_category": "Ellington",
+        "category_image": "./assets/ellington.webp",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "One River Point",
+                "property_category": "Ellington",
+                "property_sub_heading": "Signature Waterfront Living in the Heart of Business Bay",
+                "property_desc": "One River Point is Ellington Properties' newest addition to the Dubai skyline, situated in the vibrant Business Bay district. This development offers a blend of contemporary design and luxurious living, with stunning views of the Dubai Water Canal and the city's skyline. The project aims to redefine urban living with its architectural elegance and premium amenities.",
+                "Location": "Business Bay",
+                "location_search": "Dubai Water Canal, Business Bay",
+                "Property_Type": "Studios, Apartments & Duplex",
+                "Completion_Date": "Q2 2027",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 3.1,
+                "property_gallery": "./assets/ellington_one_river.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio",
+                    "Duplex"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ], 
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 400,
+                    "max_sqft": 1500
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "The Hillgate – Inspired Urban Living in DSO",
+                "property_category": "Ellington",
+                "property_sub_heading": "Nature-Inspired Luxury Living in Dubai Silicon Oasis",
+                "property_desc": "The Sanctuary is Ellington Properties' first villa community, situated in the prestigious Mohammed Bin Rashid City (MBR City). This exclusive development offers a collection of 4 to 6-bedroom villas, designed to provide residents with a luxurious and serene living experience. The villas are strategically located to offer uninterrupted views of a crystal lagoon, lush parklands, and the iconic Dubai skyline, including the Burj Khalifa. Scheduled for completion in Q4 2025, The Sanctuary promises to be a haven for those seeking privacy, elegance, and world-class amenities.",
+                "Location": "Dubai Silicon Oasis",
+                "location_search": "Technology Park, Dubai Silicon Oasis",
+                "Property_Type": "Apartments, Duplexes",
+                "Completion_Date": "Q4 2027",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 1.28,
+                "property_gallery": "./assets/The_Hillgate_ellington.webp",
+                "property_type_search": [
+                    "Apartment",
+                    "Duplex"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "area": {
+                    "min_sqft": 900,
+                    "max_sqft": 3000
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "Belgravia Gardens",
+                "property_category": "Ellington",
+                "property_sub_heading": "Modern Living in the Heart of Dubailand",
+                "property_desc": "Belgravia Gardens is Ellington Properties' newest addition to the Dubai real estate landscape, located in the vibrant Dubailand community. This development offers a collection of thoughtfully designed studios and 1–3 bedroom apartments, catering to a diverse range of lifestyles. The project emphasizes spacious interiors, high-quality finishes, and a community-centric environment, making it an ideal choice for both investors and end-users.",
+                "Location": "Dubailand",
+                "location_search": "IMG Worlds of Adventure, Dubailand",
+                "Property_Type": "Studios, Apartments",
+                "Completion_Date": "Q3 2028",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 0.75,
+                "property_gallery": "./assets/Belgravia_ellington.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ], 
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 350,
+                    "max_sqft": 1200
+                },
+                "status": "Offplan"
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "property_category": "Sobha",
+        "category_image": "./assets/sobha1.jpg",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "Sobha One",
+                "property_category": "Sobha",
+                "property_sub_heading": "Skyline-Defining Interlinked Towers in Sobha Hartland",
+                "property_desc": "A landmark development composed of 5 interconnected towers (up to 65 floors) in Sobha Hartland, offering sweeping views of Downtown and Ras Al Khor Sanctuary.",
+                "Location": "Sobha Hartland, Dubai",
+                "location_search": "Ras Al Khor Sanctuary, Sobha Hartland",
+                "Property_Type": "Apartment",
+                "Completion_Date": "Q4 2026",
+                "Payment_Plan": "60/40",
+                "Starting_Price": 0.98,
+                "property_gallery": "./assets/sobha_one.jpg",
+                "property_type_search": [
+                    "Apartment"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "area": {
+                    "min_sqft": 600,
+                    "max_sqft": 1800
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "Sobha Seahaven",
+                "property_category": "Sobha",
+                "property_sub_heading": "Lavish Waterfront Living in Dubai Harbour",
+                "property_desc": "The development features resort-style amenities—including infinity pools, a fitness studio, cinemas, marina access, and landscaped promenades—designed to enrich waterfront living. Conveniently located with seamless connection to Sheikh Zayed Road and nearby attractions, SeaHaven balances serene seaside ambiance with easy access to urban conveniences.",
+                "Location": "Dubai Harbour, Dubai",
+                "location_search": "Dubai Marina, Dubai Harbour",
+                "Property_Type": "Apartments",
+                "Completion_Date": "Q3 2027",
+                "Payment_Plan": "60/40",
+                "Starting_Price": 3.2,
+                "property_gallery": "./assets/sobha_seaheaven.webp",
+                "property_type_search": [
+                    "Apartment"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "area": {
+                    "min_sqft": 700,
+                    "max_sqft": 3500
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "360 Riverside Crescent",
+                "property_category": "Sobha",
+                "property_sub_heading": "Nature-Infused Waterfront Tower in Sobha Hartland II",
+                "property_desc": "360° Riverside Crescent is a signature diamond-shaped residential tower in Sobha Hartland II, overlooking waterways, parks, and Dubai Creek. Featuring 1–2 bedroom apartments, it offers an intimate community setting with lush surroundings and scenic views. Designed for nature enthusiasts, this tower emphasizes greenery, wellness, and waterfront living—all within easy reach of Downtown Dubai and major transport links.",
+                "Location": "Sobha Hartland II, Dubai",
+                "location_search": "Dubai Creek, Sobha Hartland II",
+                "Property_Type": "Apartments",
+                "Completion_Date": "December 2027",
+                "Payment_Plan": "60/40",
+                "Starting_Price": 1.4,
+                "property_gallery": "./assets/sobha_360_riverside.webp",
+                "property_type_search": [
+                    "Apartment"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2
+                ],
+                "bathroom": [
+                    1,
+                    2
+                ],
+                "area": {
+                    "min_sqft": 650,
+                    "max_sqft": 1100
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 4,
+                "property_name": "Sobha Hartland II",
+                "property_category": "Sobha",
+                "property_sub_heading": "Nature-Infused Master Community",
+                "property_desc": "A premier, gated waterfront development spanning 8 million sq ft, with over 1 million sq ft of green space, crystal lagoons, and walking trails—designed to offer a serene, luxurious lifestyle mere minutes from Downtown Dubai and Business Bay.",
+                "Location": "Sobha Hartland II, Dubai",
+                "location_search": "Crystal Lagoon, Sobha Hartland II",
+                "Property_Type": "Villas, Apartments, Mansion",
+                "Completion_Date": "Q4 2027",
+                "Payment_Plan": "60/40 & 40/60",
+                "Starting_Price": 1.3,
+                "property_gallery": "./assets/sobha_hartand_2.webp",
+                "property_type_search": [
+                    "Apartment",
+                    "Mansion",
+                    "Villa"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "bathroom": [
+                    2,
+                    3,
+                    4,
+                    5
+                ],
+                "area": {
+                    "min_sqft": 1000,
+                    "max_sqft": 5000
+                },
+                "status": "Offplan"
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "property_category": "Danube",
+        "category_image": "./assets/danube.webp",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "Timez by Danube",
+                "property_category": "Danube",
+                "property_sub_heading": "Convertible Studio-to-1BR Living in Dubai Silicon Oasis",
+                "property_desc": "Timez offers flexible living solutions in Dubai Silicon Oasis, featuring convertible layouts from studios to 1‑bedroom apartments with luxury finishes and private pools in select units.",
+                "Location": "Dubai Silicon Oasis",
+                "location_search": "Academic City, Dubai Silicon Oasis",
+                "Property_Type": "Studios, Apartments",
+                "Completion_Date": "Q2 2028",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 0.8,
+                "property_gallery": "./assets/timez_danube.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 400,
+                    "max_sqft": 1100
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "Oasiz by Danube",
+                "property_category": "Danube",
+                "property_sub_heading": "Contemporary Apartment Living in Dubai Silicon Oasis",
+                "property_desc": "Oasiz is a modern residential tower providing studios, 1–3 bedroom apartments equipped with smart‑home technology, luxury interiors, and wellness‑focused amenities.",
+                "Location": "Dubai Silicon Oasis",
+                "location_search": "Silicon Central Mall, Dubai Silicon Oasis",
+                "Property_Type": "Studios, Apartments",
+                "Completion_Date": "Q4 2027",
+                "Payment_Plan": "60/40",
+                "Starting_Price": 0.699,
+                "property_gallery": "./assets/Oasiz-by-Danube.webp",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 420,
+                    "max_sqft": 1000
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "Bayz 102 by Danube",
+                "property_category": "Danube",
+                "property_sub_heading": "Iconic High-Rise Living in Business Bay",
+                "property_desc": "A 103‑storey skyscraper featuring studios through 4‑bedroom apartments, plus penthouses and presidential suites with options including private pools—all fully furnished with premium Italian Dolce Vita interiors.",
+                "Location": "Business Bay",
+                "location_search": "Dubai Canal, Business Bay",
+                "Property_Type": "Studios, Flex Studios, Penthouse, Presidential suite",
+                "Completion_Date": "December 2028",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 1.27,
+                "property_gallery": "./assets/bayz_danube.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Penthouse",
+                    "Presidential"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "area": {
+                    "min_sqft": 450,
+                    "max_sqft": 2200
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 4,
+                "property_name": "Diamondz by Danube",
+                "property_category": "Danube",
+                "property_sub_heading": "Diamondz – The Jewel of JLT",
+                "property_desc": "A striking 62‑storey residential skyscraper by Danube Properties featuring 1219 fully furnished studios to 4‑bedroom apartments, some with private pools, all finished in luxurious style.",
+                "Location": "Jumeirah Lake Towers (JLT)",
+                "location_search": "DMCC Metro Station, Jumeirah Lake Towers",
+                "Property_Type": "Studios to 4 bedrooms",
+                "Completion_Date": "November 2027",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 1.1,
+                "property_gallery": "./assets/Diamondz-by-Danube.jpg",
+                "property_type_search": [
+                    "Studio"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 420,
+                    "max_sqft": 1500
+                },
+                "status": "Offplan"
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "property_category": "Samana",
+        "category_image": "./assets/samana.webp",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "Samana Barari Heights",
+                "property_category": "Samana",
+                "property_sub_heading": "Elevated Green Living",
+                "property_desc": "A boutique residential tower offering studio to 4-bedroom duplex apartments, each featuring private pools, set amidst lush surroundings in the emerging Majan community.",
+                "Location": "Majan Community, Dubai",
+                "location_search": "Majan Community, Dubai",
+                "Property_Type": "Studios, Apartments, Duplex",
+                "Completion_Date": "Q4 2028",
+                "Payment_Plan": "20/50/30",
+                "Starting_Price": 0.759,
+                "property_gallery": "./assets/Samana-Barari-Heights.webp",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio",
+                    "Duplex"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4
+                ],
+                "area": {
+                    "min_sqft": 450,
+                    "max_sqft": 1900
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "Samana Portofino (Dubai Production City)",
+                "property_category": "Samana",
+                "property_sub_heading": "Italian Riviera Living with Private Pools",
+                "property_desc": "Inspired by Italy’s Portofino, this project brings Mediterranean elegance to Dubai. Each apartment features its own private pool and stylish interiors. Located in Dubai Production City, it combines leisure, charm, and investment value.",
+                "Location": "Dubai Production City, Dubai",
+                "location_search": "Dubai Production City, Dubai",
+                "Property_Type": "Studios, Apartments",
+                "Completion_Date": "Around 2026",
+                "Payment_Plan": "10% down + instalments",
+                "Starting_Price": 0.7,
+                "property_gallery": "./assets/samana_portofino.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Studio"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2
+                ],
+                "bathroom": [
+                    1,
+                    2
+                ],
+                "area": {
+                    "min_sqft": 400,
+                    "max_sqft": 900
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "Samana Park Ville",
+                "property_category": "Samana",
+                "property_sub_heading": "Nature-Infused Living with Private Pools",
+                "property_desc": "A 20-storey tower in the Dubai Land Residence Complex (DLRC) offering studios, 1–2 BR units, 3 BR apartments, and penthouses—all featuring private plunge pools. The sleek design, inspired by pearls, blends modern architecture with a lush green setting.",
+                "Location": "Dubai Land Residence Complex (DLRC), Dubai",
+                "location_search": "Dubai Land Residence Complex, Dubai",
+                "Property_Type": "Studios, Penthouse",
+                "Completion_Date": "Q2 2028",
+                "Payment_Plan": "PDC and Non-PDC",
+                "Starting_Price": 0.699,
+                "property_gallery": "./assets/Samana-Parkville.jpg",
+                "property_type_search": [
+                    "Studio",
+                    "Penthouse"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 400,
+                    "max_sqft": 1200
+                },
+                "status": "Offplan"
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "property_category": "Tiger",
+        "category_image": "./assets/tiger1.jpg",
+        "property": [
+            {
+                "id": 1,
+                "property_name": "Tiger Sky Tower – Business Bay, Dubai",
+                "property_category": "Tiger",
+                "property_sub_heading": "The World’s Tallest Residential Tower with Record-Breaking Luxury Living",
+                "property_desc": "Tiger Sky Tower will be the tallest residential tower in the world at 122 floors, offering iconic views of Burj Khalifa and the Dubai skyline. It features record-breaking amenities like the world's highest infinity pool, sky restaurant, rainforest, zipline, and wellness zones. This iconic development sets a new benchmark for luxury and innovation in Downtown Dubai.",
+                "Location": "Business Bay, Dubai",
+                "location_search": "Burj Khalifa View, Business Bay",
+                "Property_Type": "Apartments, Penthouse",
+                "Completion_Date": "Q4 2028",
+                "Payment_Plan": "70/30",
+                "Starting_Price": 2.2,
+                "property_gallery": "./assets/tiger_sky_tower.jpg",
+                "property_type_search": [
+                    "Apartment",
+                    "Penthouse"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6
+                ],
+                "area": {
+                    "min_sqft": 850,
+                    "max_sqft": 7000
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 2,
+                "property_name": "Auresta Tower",
+                "property_category": "Tiger",
+                "property_sub_heading": "Vertical Elegance in JVC",
+                "property_desc": "A 63-storey residential skyscraper offering fully furnished studios, 1–2 bedroom apartments, and 3‑bed duplexes. Designed with contemporary finishes, smart climate control, and expansive balconies showcasing panoramic views of Dubai’s skyline.",
+                "Location": "Jumeirah Village Circle (JVC), Dubai",
+                "location_search": "Near JVC Park, Jumeirah Village Circle",
+                "Property_Type": "Studios, Duplex",
+                "Completion_Date": "Q4 2028",
+                "Payment_Plan": "80/20, 70/30, 60/40",
+                "Starting_Price": 0.62,
+                "property_gallery": "./assets/auresta-tower-tiger.webp",
+                "property_type_search": [
+                    "Studio",
+                    "Duplex"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 350,
+                    "max_sqft": 1200
+                },
+                "status": "Offplan"
+            },
+            {
+                "id": 3,
+                "property_name": "Ananda Residences",
+                "property_category": "Tiger",
+                "property_sub_heading": "Twin-Tower Urban Elegance",
+                "property_desc": "A 54-storey twin-tower development offering fully furnished studios, 1‑ and 2‑bedroom apartments, and 3‑bedroom duplexes designed for modern sophistication.",
+                "Location": "Business Bay, Dubai",
+                "location_search": "Near Dubai Water Canal, Business Bay",
+                "Property_Type": "Studios, Duplex",
+                "Completion_Date": "June 2028",
+                "Payment_Plan": "70/30, 80/20",
+                "Starting_Price": 0.577,
+                "property_gallery": "./assets/anada-tiger.jpg",
+                "property_type_search": [
+                    "Studio",
+                    "Duplex"
+                ],
+                "user_type": [
+                    "Investor",
+                    "End User"
+                ],
+                "bedroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "bathroom": [
+                    1,
+                    2,
+                    3
+                ],
+                "area": {
+                    "min_sqft": 380,
+                    "max_sqft": 1150
+                },
+                "status": "Offplan"
+            }
+        ]
+    }
+]

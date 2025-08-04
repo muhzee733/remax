@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--begin::Head-->
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Offices | RE/MAX UAE</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+        rel="stylesheet">
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Our Offices | RE/MAX UAE " />
+    <meta property="og:url" content="https://remax.ae/offices" />
+    <meta property="og:site_name" content="https://remax.ae" />
+    <meta charset="utf-8">
+    <meta property="og:description"
+        content="Explore our offices, strategically located to serve you better. Find contact details, addresses, and expert teams ready to assist with your real estate needs." />
+    <meta property="og:image" itemprop="image"
+        content="https://localhost/saraai-website/public/uploads/home/logo.webp" />
+    <meta name="author" content="RE/MAX UAE">
+    <link rel="icon" type="image/x-icon" href="https://remax.ae/assets/img/brandlogo/remax_logo.svg">
+    <meta name="description"
+        content="Explore our offices, strategically located to serve you better. Find contact details, addresses, and expert teams ready to assist with your real estate needs.">
+    <meta name="keywords" content="RE/MAX">
+    <link rel="canonical" href="https://remax.ae/offices">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Our Offices | RE/MAX UAE">
+    <meta name="twitter:description"
+        content="Explore our offices, strategically located to serve you better. Find contact details, addresses, and expert teams ready to assist with your real estate needs.">
+    <meta name="twitter:image" content="https://localhost/saraai-website/public/uploads/home/logo.webp">
+    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/select2/4.0.13/css/select2.min.css" rel="stylesheet" /> -->
+    <link rel="stylesheet" href=https://remax.ae/assets/css/select2.css>
+    <meta name="csrf-token" content="FICKL2XTMk91tHH4CKOsN5Agblcb1xTDnchkI5sf">
+
+    <link rel="stylesheet" href=https://remax.ae/assets/css/style.css>
+    <link rel="stylesheet" href=https://remax.ae/assets/base/colors.css>
+    <link rel="stylesheet" href=https://remax.ae/assets/base/typography.css>
+    <link rel="stylesheet" href=https://remax.ae/assets/base/mixins.css>
+
+    <!-- Owl Carousel CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.theme.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+    <style>
+        .spinner2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .dot2 {
+            width: 15px;
+            height: 15px;
+            margin: 0 5px;
+            background-color: blue;
+            border-radius: 50%;
+            animation: bounce 1.2s infinite ease-in-out;
+        }
+
+        .dot2:nth-child(1) {
+            animation-delay: -0.32s;
+        }
+
+        .dot2:nth-child(2) {
+            animation-delay: -0.16s;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            80%,
+            100% {
+                transform: scale(0);
+            }
+
+            40% {
+                transform: scale(1);
+            }
+        }
+
+        .spinner3 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .dot3 {
+            width: 15px;
+            height: 15px;
+            margin: 0 5px;
+            background-color: blue;
+            border-radius: 50%;
+            animation: bounce 1.2s infinite ease-in-out;
+        }
+
+        .dot3:nth-child(1) {
+            animation-delay: -0.32s;
+        }
+
+        .dot3:nth-child(2) {
+            animation-delay: -0.16s;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            80%,
+            100% {
+                transform: scale(0);
+            }
+
+            40% {
+                transform: scale(1);
+            }
+        }
+
+        /* office and agents */
+        .newstyletabs .nav-link {
+            color: #003366;
+            background-color: transparent;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .newstyletabs .nav-link.active {
+            background-color: #003366;
+            /* dark blue */
+            color: white !important;
+        }
+    </style>
+
+
+</head>
+<!--  -->
+<!--end::Head-->
+<!--begin::Body-->
+<!-- Import PhotoSwipe Styles -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.2/photoswipe.min.css"
+    integrity="sha512-LFWtdAXHQuwUGH9cImO9blA3a3GfQNkpF2uRlhaOpSbDevNyK1rmAjs13mtpjvWyi+flP7zYWboqY+8Mkd42xA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    /* .spinner3 {
+        display: none;
+    } */
+</style>
+
+<body>
+
+
+    <section id="office_search">
+        <!-- Banner era -->
+        <section class="full-bg-section rm_banner newbannersectionmain forsearchpageonly">
+            <svg class="outlined_borders" width="1920" height="1026" viewBox="0 0 1920 1026" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <rect opacity="0.1" x="100" width="1" height="1026" fill="white" />
+                <rect opacity="0.1" x="529.75" width="1" height="1026" fill="white" />
+                <rect opacity="0.1" x="959.5" width="1" height="1026" fill="white" />
+                <rect opacity="0.1" x="1389.25" width="1" height="1026" fill="white" />
+                <rect opacity="0.1" x="1819" width="1" height="1026" fill="white" />
+            </svg>
+
+            <!-- include header here -->
+            <!-- Banner era -->
+
+            <header>
+                <div class="subheader" id="full_width">
+                    <div class="flexed_item_subheader">
+                        <ul class="social-icons d-none">
+                            <li>
+                                <a href="https://www.facebook.com/p/RE-MAX-UAE-100063581856702/" target="_blank"
+                                    title="Facebook">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M15.51 5.50411H17.39V2.32411C16.4798 2.22946 15.5652 2.18273 14.65 2.18411C11.93 2.18411 10.07 3.84411 10.07 6.88411V9.50411H7V13.0641H10.07V22.1841H13.75V13.0641H16.81L17.27 9.50411H13.75V7.23411C13.75 6.18411 14.03 5.50411 15.51 5.50411Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.instagram.com/remaxuae/" target="_blank" title="Insagram">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M16 3.42676H8C5.23858 3.42676 3 5.66534 3 8.42676V16.4268C3 19.1882 5.23858 21.4268 8 21.4268H16C18.7614 21.4268 21 19.1882 21 16.4268V8.42676C21 5.66534 18.7614 3.42676 16 3.42676ZM19.25 16.4268C19.2445 18.2194 17.7926 19.6713 16 19.6768H8C6.20735 19.6713 4.75549 18.2194 4.75 16.4268V8.42676C4.75549 6.63411 6.20735 5.18225 8 5.17676H16C17.7926 5.18225 19.2445 6.63411 19.25 8.42676V16.4268ZM16.75 8.67676C17.3023 8.67676 17.75 8.22904 17.75 7.67676C17.75 7.12448 17.3023 6.67676 16.75 6.67676C16.1977 6.67676 15.75 7.12448 15.75 7.67676C15.75 8.22904 16.1977 8.67676 16.75 8.67676ZM12 7.92676C9.51472 7.92676 7.5 9.94148 7.5 12.4268C7.5 14.9121 9.51472 16.9268 12 16.9268C14.4853 16.9268 16.5 14.9121 16.5 12.4268C16.5027 11.2325 16.0294 10.0863 15.1849 9.24184C14.3404 8.39735 13.1943 7.9241 12 7.92676ZM9.25 12.4268C9.25 13.9456 10.4812 15.1768 12 15.1768C13.5188 15.1768 14.75 13.9456 14.75 12.4268C14.75 10.908 13.5188 9.67676 12 9.67676C10.4812 9.67676 9.25 10.908 9.25 12.4268Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://www.linkedin.com/company/re-max-uae/?originalSubdomain=ae"
+                                    target="_blank" title="LinkedIn">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M21.5994 21.7847V14.7527C21.5994 11.2967 20.8554 8.65674 16.8234 8.65674C14.8794 8.65674 13.5834 9.71274 13.0554 10.7207H13.0074V8.96874H9.19141V21.7847H13.1754V15.4247C13.1754 13.7447 13.4874 12.1367 15.5514 12.1367C17.5914 12.1367 17.6154 14.0327 17.6154 15.5207V21.7607H21.5994V21.7847Z"
+                                            fill="white" />
+                                        <path d="M2.71094 8.96924H6.69494V21.7852H2.71094V8.96924Z" fill="white" />
+                                        <path
+                                            d="M4.70244 2.58643C3.43044 2.58643 2.39844 3.61843 2.39844 4.89043C2.39844 6.16243 3.43044 7.21843 4.70244 7.21843C5.97444 7.21843 7.00644 6.16243 7.00644 4.89043C7.00644 3.61843 5.97444 2.58643 4.70244 2.58643Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://www.youtube.com/c/REMAXUAE/" target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M21.5914 7.38709C21.4775 6.96449 21.2549 6.57909 20.9457 6.26926C20.6366 5.95942 20.2517 5.73595 19.8294 5.62109C18.2634 5.19109 11.9984 5.18409 11.9984 5.18409C11.9984 5.18409 5.73438 5.17709 4.16738 5.58809C3.7453 5.70824 3.3612 5.93487 3.05194 6.24622C2.74269 6.55758 2.51866 6.94321 2.40138 7.36609C1.98838 8.93209 1.98438 12.1801 1.98438 12.1801C1.98438 12.1801 1.98038 15.4441 2.39038 16.9941C2.62038 17.8511 3.29538 18.5281 4.15338 18.7591C5.73538 19.1891 11.9834 19.1961 11.9834 19.1961C11.9834 19.1961 18.2484 19.2031 19.8144 18.7931C20.2369 18.6784 20.6221 18.4555 20.932 18.1463C21.2419 17.8371 21.4658 17.4523 21.5814 17.0301C21.9954 15.4651 21.9984 12.2181 21.9984 12.2181C21.9984 12.2181 22.0184 8.95309 21.5914 7.38709ZM9.99438 15.1891L9.99938 9.18909L15.2064 12.1941L9.99438 15.1891Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <div class="right-side d-none">
+                            <div class="custom-dropdown">
+                                <select class="dropdown font_18_med">
+                                    <option value="option1">JOIN RE/MAX</option>
+                                </select>
+                            </div>
+                            <button class="login-btn font_18_med">Login</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="subheader" id="without_bg_img">
+                    <nav class="navbar navbar-expand-lg navbar-light">
+                        <div class="container-fluid">
+                            <div class="row custom_styles justify-content-between">
+                                <a class="navbar-brand" href="https://remax.ae/listings">
+                                    <img src=https://remax.ae/assets/img/brandlogo/remaxbrands.png class="logo_uae" />
+                                </a>
+                                <div class="responsivebar">
+                                    <!-- Toggler/collapsible Button -->
+                                    <button class="navbar-toggler" type="button" data-toggle="collapse"
+                                        data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false"
+                                        aria-label="Toggle navigation">
+                                        <!-- <img src=https://remax.ae/assets/img/icons/menu-textalign-right.svg /> -->
+                                        <div id="line-1" class="mobile_nav_toggleBtn_line"></div>
+                                        <div id="line-2" class="mobile_nav_toggleBtn_line"></div>
+                                        <div id="line-3" class="mobile_nav_toggleBtn_line"></div>
+                                    </button>
+
+                                    <!-- Navbar links -->
+                                    <div class="collapse navbar-collapse" id="navbarNav">
+                                        <ul class="navbar-nav ml-center">
+                                            <li class="nav-item doted_link">
+                                                <a class="nav-link " href="index.html">Home</a>
+                                            </li>
+                                            <li class="nav-item doted_link">
+                                                <a href="findProperty.html" class="nav-link ">Find
+                                                    Properties</a>
+                                            </li>
+
+                                            <li class="nav-item doted_link  d-none">
+                                                <a class="nav-link" href="#">New Projects</a>
+                                            </li>
+                                            <li class="nav-item doted_link">
+                                                <a id="nav-find-offices" class="nav-link active"
+                                                    href="findOffice.html">Find Offices & Agents</a>
+                                            </li>
+                                            <!-- <li class="nav-item doted_link">
+                                    <a class="nav-link" href="">Area Guide</a>
+                                </li> -->
+                                            <!-- <li class="nav-item doted_link">
+                                    <a class="nav-link" href="https://remax.ae/buy/listings">Buy</a>
+                                </li>
+                                <li class="nav-item doted_link">
+                                    <a class="nav-link" href="https://remax.ae/rent/listings">Rent</a>
+                                </li> -->
+                                            <li class="nav-item d-none" id="">
+                                                <a class="nav-link doted_link" href="#" id="aboutDropdown" role="button"
+                                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                                    Find Properties
+                                                </a>
+                                            </li>
+                                            <li class="nav-item dropdown dropdowngeneral" id="about_us">
+                                                <a class="dropdown-toggle nav-link doted_link" href="#"
+                                                    id="aboutDropdown" role="button" data-toggle="dropdown"
+                                                    aria-haspopup="true" aria-expanded="false">
+                                                    About Us
+                                                </a>
+                                                <div class="dropdown-menu dropdown-arrow"
+                                                    aria-labelledby="aboutDropdown">
+                                                    <a class="dropdown-item" href="remax_global.html">RE/MAX
+                                                        Global</a>
+                                                    <a class="dropdown-item" href="remax_uae.html">RE/MAX
+                                                        UAE</a>
+                                                    <a class="dropdown-item" href="remax_uae.html">RE/MAX Dream</a>
+                                                    <a class="dropdown-item" href="build_career.html">Build Career</a>
+                                                </div>
+                                            </li>
+                                            <!-- <li class="nav-item doted_link before_dot">
+                                    <a class="nav-link" href="#">Blog</a>
+                                </li> -->
+                                            <li class="nav-item ">
+                                                <a class="nav-link doted_link" href="contactUs.html">Contact Us</a>
+                                            </li>
+
+                                            <li class="nav-item d-block d-lg-none">
+                                                <a href="#" class="btnheader">
+                                                    LOGIN
+                                                </a>
+                                            </li>
+                                            <!-- <li class="nav-item doted_link">
+                                    <a class="nav-link" href="#">EGY<span class="text-muted">/UAE</span></a>
+                                </li>
+                                <li class="nav-item">
+                                    <a id="toggle-link" class="nav-link" href="#">UAE</a>
+                                </li> -->
+                                            <!-- <li class="nav-item list_your_property mb_view">
+                                    <button class="btn btn-outlined btn-call-us font_18_bold">
+                                    <img class="d-block" src=https://remax.ae/assets/img/icons/phone-flip.svg.svg alt="" />
+                                    Book your property valuation
+                                    </button>
+                                </li> -->
+                                        </ul>
+                                    </div>
+                                </div>
+                                <!-- <div class="nav-item list_your_property desk_view">
+                        <button class="btn btn-outlined btn-call-us font_18_bold">
+                        <img class="d-block" src=https://remax.ae/assets/img/icons/phone-flip.svg.svg alt="" />
+                        Book your property valuation
+                        </button>
+                    </div> -->
+                            </div>
+                        </div>
+                    </nav>
+                </div>
+            </header>
+
+            <!-- end -->
+
+            <script type="text/javascript">
+                var togglebtnmenu = "https://remax.ae/assets/img/icons/menu-textalign-right.svg"
+                var togglebtncross = "https://remax.ae/assets/img/icons/textalign-right.svg";
+
+                var arrowleftie = "https://remax.ae/assets/img/icons/arrow-left.svg"
+                var arrowrightie = "https://remax.ae/assets/img/icons/arrow-right.svg"
+
+
+            </script>
+
+            <div class="inner_form_ui_data mt_172 listinginner_form_ui_data">
+                <h1 class="mainheadingbanner">Search for RE/MAX<span class="line-breaksearchtext"><br></span> Offices &
+                    Agents</h1>
+                <ul class="nav nav-tabs newstyletabs" id="content_tabs" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" id="tab3-tab" href="#" role="tab" aria-controls="tab3"
+                            aria-selected="true" onclick="showSection('offices', event)">Office</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" id="tab4-tab" href="#" role="tab" aria-controls="tab4" aria-selected="false"
+                            onclick="showSection('agents', event)">Agent</a>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <!-- end -->
+    </section>
+
+    <!-- show result office and agents -->
+    <section class="content-section py-4">
+        <div class="container">
+            <!-- Offices Section -->
+            <div id="offices">
+                <!-- Office cards will be injected here -->
+            </div>
+
+            <!-- Agents Section -->
+            <div id="agents" style="display:none;">
+                <!-- Agent cards will be injected here -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- office and agent button -->
+    <script>
+        function showSection(sectionId, event) {
+            event.preventDefault();
+
+            // Toggle content visibility
+            document.getElementById('offices').style.display = sectionId === 'offices' ? 'block' : 'none';
+            document.getElementById('agents').style.display = sectionId === 'agents' ? 'block' : 'none';
+
+            // Toggle active tab styling
+            document.querySelectorAll('.newstyletabs .nav-link').forEach(link => {
+                link.classList.remove('active');
+                link.setAttribute('aria-selected', 'false');
+            });
+
+            if (sectionId === 'offices') {
+                document.getElementById('tab3-tab').classList.add('active');
+                document.getElementById('tab3-tab').setAttribute('aria-selected', 'true');
+            } else {
+                document.getElementById('tab4-tab').classList.add('active');
+                document.getElementById('tab4-tab').setAttribute('aria-selected', 'true');
+            }
+        }
+
+        // Initial state: show offices and set Office tab active
+        window.onload = () => {
+            showSection('offices', new Event('load'));
+        }
+    </script>
+
+    <!-- Footer -->
+    <footer class="footer-padd paddingeneral">
+        <div class="logo_footer">
+            <img src=https://remax.ae/assets/img/brandlogo/remax_logo.svg />
+        </div>
+        <div class="container-fluid">
+            <div class="footer-content">
+                <div class="footer-box">
+                    <div class="property_content_footer">
+                        <img src=https://remax.ae/assets/img/brandlogo/footer-logo.png class="footer_logo_uae" />
+                    </div>
+                </div>
+
+                <div class="footer-box" id="about_remax_footer">
+                    <div class="property_content_footer">
+                        <div class="footer_heads">About RE/MAX</div>
+                        <ul class="p-0">
+                            <li class="">
+                                <a href="remax_global.html">
+                                    RE/MAX Global
+                                </a>
+                            </li>
+                            <li class="">
+                                <a href="remax_uae.html">
+                                    RE/MAX UAE</a>
+                            </li>
+                            <li class="">
+                                <a href="#">RE/MAX Dream</a>
+                            </li>
+                            <li class="">
+                                <a href=https://remax.ae/privacypolicy>
+                                    Privacy Policy
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-box">
+                    <div class="property_content_footer">
+                        <div class="footer_heads">Offices & Agents</div>
+                        <ul class="p-0">
+                            <li class="hover_color"><a href="https://remax.ae/offices">Find an Office</a></li>
+                            <!-- <li class="hover_color"><a href="https://remax.ae/offices">Find an Agent</a></li> -->
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="footer-box  subscribefooter">
+                    <div class="footer_heads ">Subscribe to Newsletter</div>
+                    <form action="#" method="post" class="">
+                        <div class="form-row w-100 m-0">
+                            <div class="form-group w-100">
+                                <input type="text" placeholder="Enter your email here...." id="" name="">
+                                <button class="btn-secondary-radius w-100">SUBSCRIBE NOW</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="footer-box socials_cols ">
+                    <div class="property_content_footer contact_actions ">
+                        <div class="footer_heads " id="contact-Us">Contact Us</div>
+                        <ul class="p-0">
+                            <li class="">
+                                <span>
+                                    <img src="https://remax.ae/assets/img/icons/call.svg" alt="" />
+                                </span>
+                                <a href="tel:+971 58 585 0067">+971 58 585 0067</a>
+                            </li>
+                            <li>
+                                <span>
+                                    <img src=https://remax.ae/assets/img/icons/sms_light.svg />
+                                </span>
+                                <a href="mailto:ahmad.nasr@remax.ae">ahmad.nasr@remax.ae</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="social_flex property_content_footer">
+                        <div class="footer_heads " id="socials-head">Socials</div>
+                        <ul class="social-icons ">
+                            <li class="mb-0">
+                                <a href="https://www.facebook.com/p/RE-MAX-UAE-100063581856702/" target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M15.51 5.50411H17.39V2.32411C16.4798 2.22946 15.5652 2.18273 14.65 2.18411C11.93 2.18411 10.07 3.84411 10.07 6.88411V9.50411H7V13.0641H10.07V22.1841H13.75V13.0641H16.81L17.27 9.50411H13.75V7.23411C13.75 6.18411 14.03 5.50411 15.51 5.50411Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="mb-0">
+                                <a href="https://www.instagram.com/remaxuae/" target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path fill-rule="evenodd" clip-rule="evenodd"
+                                            d="M16 3.42676H8C5.23858 3.42676 3 5.66534 3 8.42676V16.4268C3 19.1882 5.23858 21.4268 8 21.4268H16C18.7614 21.4268 21 19.1882 21 16.4268V8.42676C21 5.66534 18.7614 3.42676 16 3.42676ZM19.25 16.4268C19.2445 18.2194 17.7926 19.6713 16 19.6768H8C6.20735 19.6713 4.75549 18.2194 4.75 16.4268V8.42676C4.75549 6.63411 6.20735 5.18225 8 5.17676H16C17.7926 5.18225 19.2445 6.63411 19.25 8.42676V16.4268ZM16.75 8.67676C17.3023 8.67676 17.75 8.22904 17.75 7.67676C17.75 7.12448 17.3023 6.67676 16.75 6.67676C16.1977 6.67676 15.75 7.12448 15.75 7.67676C15.75 8.22904 16.1977 8.67676 16.75 8.67676ZM12 7.92676C9.51472 7.92676 7.5 9.94148 7.5 12.4268C7.5 14.9121 9.51472 16.9268 12 16.9268C14.4853 16.9268 16.5 14.9121 16.5 12.4268C16.5027 11.2325 16.0294 10.0863 15.1849 9.24184C14.3404 8.39735 13.1943 7.9241 12 7.92676ZM9.25 12.4268C9.25 13.9456 10.4812 15.1768 12 15.1768C13.5188 15.1768 14.75 13.9456 14.75 12.4268C14.75 10.908 13.5188 9.67676 12 9.67676C10.4812 9.67676 9.25 10.908 9.25 12.4268Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="mb-0">
+                                <a href="https://www.linkedin.com/company/re-max-uae/?originalSubdomain=ae"
+                                    target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M21.5994 21.7847V14.7527C21.5994 11.2967 20.8554 8.65674 16.8234 8.65674C14.8794 8.65674 13.5834 9.71274 13.0554 10.7207H13.0074V8.96874H9.19141V21.7847H13.1754V15.4247C13.1754 13.7447 13.4874 12.1367 15.5514 12.1367C17.5914 12.1367 17.6154 14.0327 17.6154 15.5207V21.7607H21.5994V21.7847Z"
+                                            fill="white" />
+                                        <path d="M2.71094 8.96924H6.69494V21.7852H2.71094V8.96924Z" fill="white" />
+                                        <path
+                                            d="M4.70244 2.58643C3.43044 2.58643 2.39844 3.61843 2.39844 4.89043C2.39844 6.16243 3.43044 7.21843 4.70244 7.21843C5.97444 7.21843 7.00644 6.16243 7.00644 4.89043C7.00644 3.61843 5.97444 2.58643 4.70244 2.58643Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                            <li class="mb-0">
+                                <a href="https://www.youtube.com/c/REMAXUAE/" target="_blank">
+                                    <svg width="20" height="20" viewBox="0 0 24 25" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M21.5914 7.38709C21.4775 6.96449 21.2549 6.57909 20.9457 6.26926C20.6366 5.95942 20.2517 5.73595 19.8294 5.62109C18.2634 5.19109 11.9984 5.18409 11.9984 5.18409C11.9984 5.18409 5.73438 5.17709 4.16738 5.58809C3.7453 5.70824 3.3612 5.93487 3.05194 6.24622C2.74269 6.55758 2.51866 6.94321 2.40138 7.36609C1.98838 8.93209 1.98438 12.1801 1.98438 12.1801C1.98438 12.1801 1.98038 15.4441 2.39038 16.9941C2.62038 17.8511 3.29538 18.5281 4.15338 18.7591C5.73538 19.1891 11.9834 19.1961 11.9834 19.1961C11.9834 19.1961 18.2484 19.2031 19.8144 18.7931C20.2369 18.6784 20.6221 18.4555 20.932 18.1463C21.2419 17.8371 21.4658 17.4523 21.5814 17.0301C21.9954 15.4651 21.9984 12.2181 21.9984 12.2181C21.9984 12.2181 22.0184 8.95309 21.5914 7.38709ZM9.99438 15.1891L9.99938 9.18909L15.2064 12.1941L9.99438 15.1891Z"
+                                            fill="white" />
+                                    </svg>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border_footer"></div>
+            <div class="row all_rights">
+                <div id="allRights-Reserved" class="col-12 col-sm-6">
+                    <p class="office-text fw-700">©2025. All rights reserved.</p>
+                    <p class="office-text">Each office independently owned and operated.</p>
+                </div>
+
+            </div>
+    </footer>
+    <!-- footer end -->
+
+    <script>
+        var searchparams = [];
+    </script>
+    <!-- Vendor JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+    <!-- Owl Carousel JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/owl-carousel/1.3.3/owl.carousel.min.js"></script>
+
+    <script src=https://remax.ae/assets/js/select2.js></script>
+    <script src=https://remax.ae/assets/js/functions.js></script>
+    <!-- PhotoSwipe core JS file -->
+    <script>
+        sessionStorage.setItem('tabTrack', 'gridTab');
+
+        // Read the 'tab' query parameter
+        const params = window.location.href;
+
+        setTimeout(() => {
+            if (params.includes('#tab4')) {
+                $('#tab4-tab').trigger('click');
+            }
+            else {
+                $('#tab3-tab').trigger('click');
+            }
+        }, 1000);
+    </script>
+
+    <script type="text/javascript">
+        var keywords = [];
+
+
+        function searchOffices() {
+            sessionStorage.removeItem('onSearchAgentsCalled');
+            onSearchOffciessCalled();
+            const formData = $('.main-search-form-office').serialize();
+            const sanitizedFormData = formData.replace(/\//g, '');
+            const sort = $("#sort").length ? $("#sort").val() : 'asc';
+            const width = window.innerWidth;
+            const perPage = width > 768 ? 12 : 6;
+
+            const data = sanitizedFormData + '&sort=' + sort + '&perPage=' + perPage;
+            const tabTrack = getCookie('tabTrack');
+            $.ajax({
+                url: "https://remax.ae/get-offices",
+                type: "GET",
+                data: data, // Send serialized form data along with the page number
+                beforeSend: function (xhr) {
+                    xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest'); // Set header for Laravel AJAX requests
+                    $(".spinner3").show();
+                    $(".offices").html(""); // Clear previous results
+                },
+                success: function (data) {
+
+                    const params = new URLSearchParams(sanitizedFormData);
+                    const keyword = params.get("keyword[]") || "";
+                    const title = params.get("title") || "";
+                    let CountryId = document.getElementById(country_id);
+                    let country = CountryId == 83 ? "Egypt" : "UAE";
+                    let titleElement = document.querySelector("title");
+                    // let metaTagOg = document.querySelector(`meta[property="og:title]`);
+                    let metaTagTw = document.querySelector(`meta[name="twitter:title}]`);
+
+                    if (titleElement) {
+                        if (keyword && !title) {
+                            titleElement.textContent = `${keyword} Real Estate Offices | RE/MAX ${country}`;
+                            // metaTagOg.setAttribute('content',`${keyword} Real Estate Offices | RE/MAX ${country}`)
+                            metaTagTw.setAttribute('content', `${keyword} Real Estate Offices | RE/MAX ${country}`)
+                        } else if (!keyword && title) {
+                            titleElement.textContent = `${title} Real Estate | RE/MAX ${country}`;
+                            // metaTagOg.setAttribute('content',`${title} Real Estate | RE/MAX ${country}`)
+                            metaTagTw.setAttribute('content', `${title} Real Estate | RE/MAX ${country}`)
+                        } else if (keyword && title) {
+                            titleElement.textContent = `${title} Real Estate in ${keyword} | RE/MAX ${country}`;
+                            // metaTagOg.setAttribute('content',`${title} Real Estate in ${keyword} | RE/MAX ${country}`)
+                            metaTagTw.setAttribute('content', `${title} Real Estate in ${keyword} | RE/MAX ${country}`)
+                        }
+                    }
+                    setTimeout(function () {
+                        $(".spinner3").hide();
+                        $('.offices').html(data); // Update the results
+                        if (tabTrack === 'mapTab') {
+                            $("div[tab='1']").removeClass("show active");
+                            $("div[tab='2']").addClass("show active");
+                            $("#map_view .text").text("GRID VIEW");
+                            $("#map_view").parents(".container-fluid").addClass("full_width")
+                            // $("#map_view").find(".text").text("MAP VIEW");
+                            $("#map_view img").attr("src", indexViewImg);
+                        } else {
+                            $("div[tab='2']").removeClass("show active");
+                            $("div[tab='1']").addClass("show active");
+                            $("#map_view").parents(".container-fluid").removeClass("full_width")
+                            $("#map_view .text").text("MAP VIEW");
+                            $("#map_view img").attr("src", mapViewImg);
+                        }
+                    }, 1000);
+                },
+                error: function (xhr, status, error) {
+                    console.error("Error fetching offices:", error);
+                    $(".spinner3").hide();
+                }
+            });
+        }
+
+        function getCookie(name) {
+            const value = `; ${document.cookie}`;
+            const parts = value.split(`; ${name}=`);
+            if (parts.length === 2) return parts.pop().split(';').shift();
+            return null;
+        }
+
+        function searchAgents() {
+            if (!sessionStorage.getItem('onSearchAgentsCalled')) {
+                onSearchAgentsCalled();
+                sessionStorage.setItem('onSearchAgentsCalled', 'true');
+            }
+
+            const formData = $('.main-search-form-agent').serialize();
+            const sort = $("#sort").length ? $("#sort").val() : 'asc';
+            const page = $('#agent_page').val(); // Current page number
+            const tab = '#tab4'; // Fixed tab identifier
+            const data = formData + '&sort=' + sort + '&page=' + page;
+
+            const queryParams = new URLSearchParams(window.location.search);
+            queryParams.set('sort', sort);
+            queryParams.set('page', page);
+
+            // Update the browser's URL with the hash for the tab
+            const newUrl = `${window.location.pathname}?${queryParams.toString()}${tab}`;
+            history.pushState({ page }, '', newUrl); // Store page in history state
+
+            // Fetch data using AJAX
+            $.ajax({
+                url: "https://remax.ae/get-agents",
+                type: "GET",
+                data: data,
+                beforeSend: function (xhr) {
+                    xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest'); // Set header for Laravel AJAX requests
+                    $(".spinner3").show();
+
+                    // Clear the content before loading new data
+                    $(".offices").html("");
+                },
+                success: function (data) {
+                    const params = new URLSearchParams(formData);
+                    const keyword = params.get("keyword[]") || "";
+                    const title = params.get("title") || "";
+                    const specialization = params.get("specialization") || "";
+                    let speciality = specialization == 2 ? "Commercial" : "Residential";
+                    let CountryId = document.getElementById(country_id);
+                    let country = CountryId == 83 ? "Egypt" : "UAE";
+                    let titleElement = document.querySelector("title");
+                    if (titleElement) {
+                        if (keyword && !title && !specialization) {
+                            titleElement.textContent = `${keyword} - Real Estate Agents | RE/MAX ${country}`;
+                        } else if (!keyword && title && !specialization) {
+                            titleElement.textContent = `${title} - Real Estate Agents | RE/MAX ${country}`;
+                        } else if (!keyword && !title && specialization) {
+                            titleElement.textContent = `${speciality} - Real Estate Agents | RE/MAX ${country}`;
+                        } else if (keyword && !title && specialization) {
+                            titleElement.textContent = `${keyword} ${speciality} - Real Estate Agents | RE/MAX ${country}`;
+                        } else if (keyword && title && !specialization) {
+                            titleElement.textContent = `${title} ${keyword} - Real Estate Agents | RE/MAX ${country}`;
+                        } else if (!keyword && title && specialization) {
+                            titleElement.textContent = `${title} ${speciality} - Real Estate Agents | RE/MAX ${country}`;
+                        } else if (keyword && title && specialization) {
+                            titleElement.textContent = `${title} ${keyword} ${speciality} - Real Estate Agents | RE/MAX ${country}`;
+                        }
+                    }
+                    setTimeout(function () {
+                        $(".spinner3").hide();
+                        $('.offices').html(data);
+                    }, 1000);
+                },
+                error: function (xhr, status, error) {
+                    console.error("Error fetching agents:", error);
+                    $(".spinner3").hide();
+                }
+            });
+
+            // Show only the agent-related content
+            $(".officeoutline").hide();
+            $(".agentoutline").show();
+        }
+
+        function onSearchAgentsCalled() {
+            $.ajax({
+                url: "https://remax.ae/get-agents-meta",
+                type: "GET",
+                dataType: "json", // ensure jQuery parses JSON
+                success: function (data) {
+                    console.log("Raw response:", data);
+
+                    // Expecting an array: []
+                    if (Array.isArray(data) && data.length > 0) {
+                        const meta = data[0];
+                        console.log("meta_title:", meta.meta_title);
+                        console.log("meta_description:", meta.meta_description);
+
+                        // Update <title>
+                        if (meta.meta_title) {
+                            const titleEl = document.querySelector("title");
+                            if (titleEl) titleEl.textContent = meta.meta_title;
+                        }
+
+                        // Update <meta name="description">
+                        if (meta.meta_description) {
+                            const descEl = document.querySelector('meta[name="description"]');
+                            if (descEl) descEl.setAttribute("content", meta.meta_description);
+                        }
+                    } else {
+                        console.warn("Unexpected format (not array or empty):", data);
+                    }
+                },
+                error: function (xhr, status, error) {
+                    console.error("Meta fetch error:", error);
+                }
+            });
+        }
+        function onSearchOffciessCalled() {
+            $.ajax({
+                url: "https://remax.ae/get-offices-meta",
+                type: "GET",
+                dataType: "json", // ensure jQuery parses JSON
+                success: function (data) {
+                    console.log("Raw response:", data);
+
+                    // Expecting an array: []
+                    if (Array.isArray(data) && data.length > 0) {
+                        const meta = data[0];
+                        console.log("meta_title:", meta.meta_title);
+                        console.log("meta_description:", meta.meta_description);
+
+                        // Update <title>
+                        if (meta.meta_title) {
+                            const titleEl = document.querySelector("title");
+                            if (titleEl) titleEl.textContent = meta.meta_title;
+                        }
+
+                        // Update <meta name="description">
+                        if (meta.meta_description) {
+                            const descEl = document.querySelector('meta[name="description"]');
+                            if (descEl) descEl.setAttribute("content", meta.meta_description);
+                        }
+                    } else {
+                        console.warn("Unexpected format (not array or empty):", data);
+                    }
+                },
+                error: function (xhr, status, error) {
+                    console.error("Meta fetch error:", error);
+                }
+            });
+        }
+
+        // Handle browser navigation (back/forward) with popstate
+        window.addEventListener('popstate', function (event) {
+            // Get the page from the state, or default to page 1 if no state exists
+            const page = event.state?.page || 1;
+            const queryParams = new URLSearchParams(window.location.search);
+            const sort = queryParams.get('sort') || 'asc';
+            const hash = window.location.hash || '#tab4'; // Default to tab4 if no hash
+
+            // Update the form inputs with the values from the URL
+            if ($("#sort").length) $("#sort").val(sort);
+            if ($("#agent_page").length) $("#agent_page").val(page);
+
+            // Activate the correct tab based on the hash
+            if (hash === '#tab4') {
+                $(".officeoutline").hide();
+                $(".agentoutline").show();
+            }
+
+            // Trigger the search with the updated parameters
+            searchAgents();
+        });
+
+        // Adjust the page number dynamically when navigating back or forward
+        function adjustPage(delta) {
+            const currentPage = parseInt($('#agent_page').val(), 10) || 1;
+            const newPage = currentPage + delta; // Increment or decrement the page number
+            $('#agent_page').val(newPage);
+
+            // Trigger the searchAgents function with the updated page number
+            searchAgents();
+        }
+
+        // Example: Use `adjustPage(-1)` to navigate back and `adjustPage(1)` to navigate forward
+
+
+
+
+        document.addEventListener("DOMContentLoaded", function () {
+
+            // Capture the form submit event
+            let officeform = document.querySelector('.main-search-form-office');
+            let agentform = document.querySelector('.main-search-form-agent');
+            // Add event listener to the form
+            officeform.addEventListener('submit', function (e) {
+                e.preventDefault(); // Prevent default form submission
+                $("#page").val(1);
+                searchOffices(); // Call the AJAX function
+            });
+
+            agentform.addEventListener('submit', function (e) {
+                e.preventDefault(); // Prevent default form submission
+                $("#agent_page").val(1);
+                searchAgents(); // Call the AJAX function
+            });
+
+            searchOffices();
+        });
+    </script>
+    <script>
+        function storeSearchParams() {
+            const keywords = Array.from(document.querySelectorAll('select[name="keyword[]"] option:checked')).map(option => option.value);
+            const title = document.querySelector('input[name="title"]').value;
+            const language = document.querySelector('select[name="language"]').value;
+            const specialization = document.querySelector('select[name="specialization"]').value;
+
+            // Set cookies with expiration of 5 minutes (300 seconds)
+            document.cookie = `searchKeywords=${encodeURIComponent(JSON.stringify(keywords))}; path=/; max-age=300`;
+            document.cookie = `searchTitle=${encodeURIComponent(title)}; path=/; max-age=300`;
+            document.cookie = `searchLanguage=${encodeURIComponent(language)}; path=/; max-age=300`;
+            document.cookie = `searchSpecialization=${encodeURIComponent(specialization)}; path=/; max-age=300`;
+        }
+
+
+        document.addEventListener('DOMContentLoaded', function () {
+            let screenWidth = window.innerWidth;
+
+            fetch('/set-screen-width', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-CSRF-TOKEN': document.querySelector('meta[name="csrf-token"]').content
+                },
+                body: JSON.stringify({ screen_width: screenWidth })
+            })
+                .then(response => {
+                    console.log('Full response:', response);
+                    return response.json();
+                })
+                .then(data => {
+                    console.log('Success message:', data.message);
+                })
+                .catch(error => console.error('Error:', error));
+
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>
