@@ -926,46 +926,49 @@
 
     <!-- load news -->
     <script>
-        fetch('news.json')
-            .then(res => res.json())
-            .then(newsData => {
-                const newsContainer = document.getElementById('newsContainer');
-                const initialLimit = 3;
-                let showingAll = false;
-    
-                function renderNews(limit) {
-                    newsContainer.innerHTML = ''; // Clear previous cards
-                    const today = new Date(); // Get today's date
-                    const threeDaysAgo = new Date(today);
-                    threeDaysAgo.setDate(today.getDate() - 3);
-    
-                    newsData.slice(0, limit).map((news, index) => {
-                        const card = document.createElement('div');
-                        card.className = 'col mb-3';
-    
-                        const newsDate = new Date(news.date);
-                        const isLatest = newsDate >= threeDaysAgo && newsDate <= today;
-                        const latestBadge = isLatest ? '<span class="badge bg-danger position-absolute top-0 end-0 mt-2 me-2">Latest News</span>' : '';
-    
-                        card.innerHTML = `
-                            <div class="card h-100 shadow-sm position-relative">
-                                ${latestBadge}
-                                <img src="${news.image}" class="card-img-top" style="height: 200px; object-fit: cover;" alt="${news.title}">
-                                <div class="card-body">
-                                    <h5 class="card-title" style="font-size: 20px">${news.title}</h5>
-                                    <p class="card-text">${news.shortDescription || news.description}</p>
-                                    <p class="card-text text-muted small">Source: ${news.source || 'N/A'} | Date: ${news.date}</p>
-                                    <a href="news-details.html?id=${index}" class="btn btn-sm btn-secondary">Read More</a>
-                                </div>
-                            </div>`;
-                        newsContainer.appendChild(card);
-                    });
-                }
-    
-                // Initially show only 3 cards
-                renderNews(initialLimit);
-            })
-            .catch(error => console.error("Failed to load news:", error));
+fetch('news.json')
+    .then(res => res.json())
+    .then(newsData => {
+        // Sort by date descending
+        newsData.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+        const newsContainer = document.getElementById('newsContainer');
+        const initialLimit = 3;
+        let showingAll = false;
+
+        function renderNews(limit) {
+            newsContainer.innerHTML = ''; // Clear previous cards
+            const today = new Date(); // Get today's date
+            const threeDaysAgo = new Date(today);
+            threeDaysAgo.setDate(today.getDate() - 3);
+
+            newsData.slice(0, limit).map((news, index) => {
+                const card = document.createElement('div');
+                card.className = 'col mb-3';
+
+                const newsDate = new Date(news.date);
+                const isLatest = newsDate >= threeDaysAgo && newsDate <= today;
+                const latestBadge = isLatest ? '<span class="badge bg-danger position-absolute top-0 end-0 mt-2 me-2">Latest News</span>' : '';
+
+                card.innerHTML = `
+                    <div class="card h-100 shadow-sm position-relative">
+                        ${latestBadge}
+                        <img src="${news.image}" class="card-img-top" style="height: 200px; object-fit: cover;" alt="${news.title}">
+                        <div class="card-body">
+                            <h5 class="card-title" style="font-size: 20px">${news.title}</h5>
+                            <p class="card-text">${news.shortDescription || news.description}</p>
+                            <p class="card-text text-muted small">Date: ${news.date}</p>
+                            <a href="news-details.html?id=${index}" class="btn btn-sm btn-secondary">Read More</a>
+                        </div>
+                    </div>`;
+                newsContainer.appendChild(card);
+            });
+        }
+
+        // Initially show only 3 cards
+        renderNews(initialLimit);
+    })
+    .catch(error => console.error("Failed to load news:", error));
     </script>
 
     <!-- slider review -->
